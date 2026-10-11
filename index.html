@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PostgreSQL Ireland — connecting the PostgreSQL community across Ireland through meetups, technical talks and knowledge sharing.">
+  <title>PostgreSQL Ireland | The PostgreSQL Community for Ireland</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   sans-serif;
+      color: #203047;
+      background: #f7f9fc;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #173b65;
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 750;
+      letter-spacing: -0.5px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #173b65, #176b87);
+      color: white;
+      text-align: center;
+      padding: 95px 20px 100px;
+    }
+
+    .eyebrow {
+      color: #bde7f2;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4.4rem);
+      line-height: 1.15;
+      margin: 20px 0;
+      letter-spacing: -2px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      font-size: 1.15rem;
+      color: #e2edf7;
+    }
+
+    .button {
+      display: inline-block;
+      background: white;
+      color: #173b65;
+      text-decoration: none;
+      padding: 12px 23px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin: 5px;
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid #d3e6f3;
+      color: white;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 65px 24px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 48px;
+    }
+
+    h2 {
+      color: #173b65;
+      font-size: 2rem;
+      line-height: 1.3;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 26px;
+    }
+
+    .card h3 {
+      color: #176b87;
+      margin-top: 0;
+    }
+
+    .community {
+      margin-top: 60px;
+      background: #eaf2f8;
+      padding: 35px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .community a {
+      color: #145b86;
+      font-weight: 650;
+      margin: 0 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      background: #102b49;
+      color: #dce7f2;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 20px; }
+      header a { margin-left: 0; margin-right: 12px; }
+      .hero { padding: 65px 20px; }
+      main { padding: 45px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">PGIreland</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#activities">Activities</a>
+      <a href="#community">Connect</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">The PostgreSQL Community for Ireland</div>
+    <h1>PostgreSQL Ireland</h1>
+    <p>
+      Connecting people who build, use and love PostgreSQL.
+      Sharing knowledge, exploring database technology and
+      growing Ireland's PostgreSQL community together.
+    </p>
+    <a class="button" href="#community">Join the Community</a>
+    <a class="button secondary"
+       href="https://github.com/PostgreSQL-Ireland">
+      Explore GitHub
+    </a>
+  </section>
+
+  <main>
+    <section id="about" class="intro">
+      <h2>Built around PostgreSQL. Open to everyone.</h2>
+      <p>
+        PostgreSQL Ireland is a community for developers,
+        database engineers, administrators, researchers and
+        everyone interested in PostgreSQL. Our goal is to
+        create opportunities to learn, collaborate and share
+        practical experience across Ireland.
+      </p>
+    </section>
+
+    <section id="activities">
+      <div class="cards">
+        <article class="card">
+          <h3>Meetups &amp; Community</h3>
+          <p>
+            Meet fellow PostgreSQL enthusiasts, exchange ideas
+            and build connections across Ireland's tech community.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Technical Talks</h3>
+          <p>
+            Explore PostgreSQL internals, query processing,
+            performance, extensions, operations and real-world
+            engineering challenges.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>PGDay Ireland</h3>
+          <p>
+            Our long-term ambition is to bring the community
+            together for a dedicated PostgreSQL conference in Ireland.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="community" class="community">
+      <h2>Be part of the community</h2>
+      <p>
+        Interested in speaking, organising meetups, contributing
+        ideas or helping grow PostgreSQL in Ireland? We'd love
+        to hear from you.
+      </p>
+      <p>
+        <a href="https://github.com/PostgreSQL-Ireland">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/company/postgresql-ireland">
+          LinkedIn
+        </a>
+        <a href="mailto:postgresqlireland@gmail.com">
+          Email us
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    PostgreSQL Ireland · Ireland's PostgreSQL Community
+  </footer>
+
+</body>
+</html>

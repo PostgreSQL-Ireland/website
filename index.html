@@ -192,6 +192,81 @@
       color: #6b8aab;
     }
 
+    /* ── Events ── */
+    .event-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+      margin-top: 24px;
+    }
+
+    .event-card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 26px;
+    }
+
+    .event-badge {
+      display: inline-block;
+      background: #eaf2f8;
+      color: #176b87;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    .event-card h3 { color: #173b65; margin: 0 0 10px; }
+
+    .event-meta {
+      font-size: 0.88rem;
+      color: #5a7a96;
+      margin: 4px 0;
+    }
+
+    .event-links {
+      margin-top: 16px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .event-link {
+      font-size: 0.85rem;
+      color: #145b86;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .event-link:hover { text-decoration: underline; }
+
+    .event-photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .event-photos a {
+      display: block;
+      border-radius: 8px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .event-photos img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.2s;
+    }
+
+    .event-photos a:hover img { transform: scale(1.04); }
+
     @media (max-width: 600px) {
       header { padding: 20px; }
       header a { margin-left: 0; margin-right: 12px; }
@@ -208,6 +283,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#activities">Activities</a>
+      <a href="#events">Events</a>
       <a href="#organisers">Organisers</a>
       <a href="#community">Connect</a>
     </nav>
@@ -265,6 +341,52 @@
             Our long-term ambition is to bring the community
             together for a dedicated PostgreSQL conference in Ireland.
           </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="events" style="margin-top:60px;">
+      <div class="intro">
+        <h2>Meetups &amp; Events</h2>
+        <p>Bringing the PostgreSQL community together across Ireland.</p>
+      </div>
+      <div class="event-list">
+        <article class="event-card">
+          <span class="event-badge">Community Launch</span>
+          <h3>PostgreSQL Ireland — Community Launch Meetup</h3>
+          <div class="event-meta"><strong>Date:</strong> 28 November 2026 &middot; 12:00–14:00</div>
+          <div class="event-meta"><strong>Location:</strong> Dublin City Centre</div>
+          <div class="event-meta"><strong>Attendees:</strong> 29</div>
+          <p style="margin:12px 0 0; font-size:0.95rem;">
+            Our first gathering — informal introductions, open discussion
+            about the community's future, and networking. The start of
+            something great for PostgreSQL in Ireland.
+          </p>
+          <div class="event-links">
+            <a class="event-link"
+               href="https://lu.ma/5b8o3g9f"
+               target="_blank" rel="noopener noreferrer">View on Luma ↗</a>
+            <a class="event-link"
+               href="https://www.linkedin.com/events/7515555866012688384/"
+               target="_blank" rel="noopener noreferrer">View on LinkedIn ↗</a>
+          </div>
+          <div class="event-photos">
+            <a href="images/events/meetup-nov-2026/photo-1.jpg"
+               target="_blank" rel="noopener noreferrer">
+              <img src="images/events/meetup-nov-2026/photo-1.jpg"
+                   alt="PostgreSQL Ireland Community Launch Meetup — photo 1">
+            </a>
+            <a href="images/events/meetup-nov-2026/photo-2.jpg"
+               target="_blank" rel="noopener noreferrer">
+              <img src="images/events/meetup-nov-2026/photo-2.jpg"
+                   alt="PostgreSQL Ireland Community Launch Meetup — photo 2">
+            </a>
+            <a href="images/events/meetup-nov-2026/photo-3.jpg"
+               target="_blank" rel="noopener noreferrer">
+              <img src="images/events/meetup-nov-2026/photo-3.jpg"
+                   alt="PostgreSQL Ireland Community Launch Meetup — photo 3">
+            </a>
+          </div>
         </article>
       </div>
     </section>

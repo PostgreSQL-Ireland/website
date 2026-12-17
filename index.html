@@ -146,11 +146,58 @@
       font-size: 0.9rem;
     }
 
+    /* ── Organisers ── */
+    .organiser-grid {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .organiser-card {
+      text-decoration: none;
+      color: #203047;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      transition: transform 0.2s;
+    }
+
+    .organiser-card:hover { transform: translateY(-5px); }
+
+    .organiser-photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #173b65;
+      object-fit: cover;
+    }
+
+    .organiser-name {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .organiser-company {
+      font-size: 0.88rem;
+      color: #176b87;
+      font-weight: 600;
+    }
+
+    .organiser-li {
+      font-size: 0.8rem;
+      color: #6b8aab;
+    }
+
     @media (max-width: 600px) {
       header { padding: 20px; }
       header a { margin-left: 0; margin-right: 12px; }
       .hero { padding: 65px 20px; }
       main { padding: 45px 18px; }
+      .organiser-grid { gap: 32px; }
     }
   </style>
 </head>
@@ -161,6 +208,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#activities">Activities</a>
+      <a href="#organisers">Organisers</a>
       <a href="#community">Connect</a>
     </nav>
   </header>
@@ -218,6 +266,38 @@
             together for a dedicated PostgreSQL conference in Ireland.
           </p>
         </article>
+      </div>
+    </section>
+
+    <section id="organisers" style="margin-top:60px; text-align:center;">
+      <h2>Meet the Organisers</h2>
+      <p style="max-width:600px; margin:0 auto 8px;">
+        The people bringing PostgreSQL Ireland to life.
+      </p>
+      <div class="organiser-grid">
+
+        <a class="organiser-card"
+           href="https://www.linkedin.com/in/chetansuttraway/"
+           target="_blank" rel="noopener noreferrer">
+          <img class="organiser-photo"
+               src="images/organizers/chetan-suttraway.jpg"
+               alt="Chetan Suttraway">
+          <div class="organiser-name">Chetan Suttraway</div>
+          <div class="organiser-company">eBay</div>
+          <div class="organiser-li">LinkedIn ↗</div>
+        </a>
+
+        <a class="organiser-card"
+           href="https://www.linkedin.com/in/utkarash-singh/"
+           target="_blank" rel="noopener noreferrer">
+          <img class="organiser-photo"
+               src="images/organizers/utkarash-singh.jpg"
+               alt="Utkarash Singh">
+          <div class="organiser-name">Utkarash Singh</div>
+          <div class="organiser-company">Supabase</div>
+          <div class="organiser-li">LinkedIn ↗</div>
+        </a>
+
       </div>
     </section>
 
